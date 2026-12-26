@@ -1,0 +1,72 @@
+# .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+venv/
+.venv/
+
+# Environments
+.env
+.env.test
+.flaskenv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project Specific
+data/raw/*
+data/processed/*
+data/interim/*
+!data/**/.gitkeep
+
+artifacts/models/*.pt
+artifacts/models/*.onnx
+artifacts/datasets/*
+
+# SQLite databases (local data, not source)
+*.db
+*.sqlite
+*.sqlite3
+
+# Model weights in subdirectories (e.g., artifacts/models/road_damage_baseline/best.pt)
+artifacts/models/**/*.pt
+artifacts/models/**/*.onnx
+
+# Root-level pretrained weights
+yolov8n.pt
+yolov*.pt
+
+# Logs
+logs/
+*.log
+runs/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+=== RoadIntel AI — Road Maintenance Report ===
+Generated: 2026-12-26 14:56:58
+
+SUMMARY
+Total images analyzed: 1
+Total detections: 1
+
+PER-IMAGE DETECTIONS
+- India_000005.jpg: 1 detection(s)
+  - pothole (conf=0.85, severity=Medium)
